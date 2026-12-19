@@ -5,14 +5,7 @@ import { defineLazyProperty } from './lazy.js'
 import type { AppName } from './types.js'
 
 type KnownBrowser =
-  | 'chrome'
-  | 'brave'
-  | 'firefox'
-  | 'edge'
-  | 'safari'
-  | 'opera'
-  | 'vivaldi'
-  | 'chromium'
+  'chrome' | 'brave' | 'firefox' | 'edge' | 'safari' | 'opera' | 'vivaldi' | 'chromium'
 
 // Maps every raw id we might see (macOS bundle id, Linux .desktop file, Windows ProgId) to a short canonical name. Lowercased, since Windows ProgIds and macOS bundle ids don't reliably agree on casing. Covers every release channel we know of (canary/beta/dev/nightly/ESR/developer edition) so a default browser on a less common channel still resolves to its browser family instead of being reported as unsupported.
 const BROWSER_IDS: Record<string, KnownBrowser> = {
