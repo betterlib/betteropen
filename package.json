@@ -30,13 +30,13 @@
     "open-cli",
     "cli"
   ],
-  "homepage": "https://github.com/otnc/betteropen#readme",
+  "homepage": "https://github.com/betterlib/betteropen#readme",
   "bugs": {
-    "url": "https://github.com/otnc/betteropen/issues"
+    "url": "https://github.com/betterlib/betteropen/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/otnc/betteropen.git"
+    "url": "git+https://github.com/betterlib/betteropen.git"
   },
   "license": "MIT",
   "author": "otoneko.",

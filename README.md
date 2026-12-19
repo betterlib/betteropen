@@ -3,8 +3,8 @@
 > Open URLs, files, and executables. Cross-platform, ESM + CJS, dependency-free, CLI included.
 
 [![npm](https://img.shields.io/npm/v/betteropen)](https://www.npmjs.com/package/betteropen)
-[![CI](https://img.shields.io/github/actions/workflow/status/otnc/betteropen/ci.yml?branch=main&label=CI)](https://github.com/otnc/betteropen/actions)
-[![GitHub](https://img.shields.io/github/license/otnc/betteropen)](https://github.com/otnc/betteropen/blob/main/LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/betterlib/betteropen/ci.yml?branch=main&label=CI)](https://github.com/betterlib/betteropen/actions)
+[![GitHub](https://img.shields.io/github/license/betterlib/betteropen)](https://github.com/betterlib/betteropen/blob/main/LICENSE)
 [![Node](https://img.shields.io/node/v/betteropen)](https://www.npmjs.com/package/betteropen)
 [![Module](https://img.shields.io/badge/module-ESM%20%2B%20CJS-blue)](https://www.npmjs.com/package/betteropen)
 
@@ -85,7 +85,7 @@ A feature comparison against packages commonly reached for in this space — two
 
 | | betteropen | open | open-cli | tiny-open |
 | --- | --- | --- | --- | --- |
-| Link | [npm](https://www.npmjs.com/package/betteropen) · [GitHub](https://github.com/otnc/betteropen) | [npm](https://www.npmjs.com/package/open) · [GitHub](https://github.com/sindresorhus/open) | [npm](https://www.npmjs.com/package/open-cli) · [GitHub](https://github.com/sindresorhus/open-cli) | [npm](https://www.npmjs.com/package/tiny-open) · [GitHub](https://github.com/fabiospampinato/tiny-open) |
+| Link | [npm](https://www.npmjs.com/package/betteropen) · [GitHub](https://github.com/betterlib/betteropen) | [npm](https://www.npmjs.com/package/open) · [GitHub](https://github.com/sindresorhus/open) | [npm](https://www.npmjs.com/package/open-cli) · [GitHub](https://github.com/sindresorhus/open-cli) | [npm](https://www.npmjs.com/package/tiny-open) · [GitHub](https://github.com/fabiospampinato/tiny-open) |
 | Library **and** CLI, one package | ✅ | library only | CLI only, depends on `open` | library only |
 | Node.js requirement | >= 20 (declared) | >= 20 | >= 22 | not declared |
 | Default browser detection | ✅ | ✅ | via `open` | — |
